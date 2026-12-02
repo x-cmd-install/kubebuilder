@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,386 · **Forks**: 1,722 · **Open issues**: 1,874 · **Contributors**: 888
+- **Stars**: 9,387 · **Forks**: 1,722 · **Open issues**: 1,874 · **Contributors**: 889
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 47 | 6 | 8 | 7 | 0 |
-| last60d | 2026-10-02 | 0 | 97 | 9 | 19 | 11 | 0 |
-| 90d | 2026-09-02 | 1 | 136 | 9 | 31 | 11 | 0 |
-| last180d | 2026-06-04 | 2 | 307 | 17 | 89 | 26 | 0 |
-| 360d | 2025-12-06 | 8 | 624 | 17 | 166 | 32 | 0 |
-| last720d | 2024-12-11 | 19 | 1148 | 18 | 310 | 36 | 2109 |
+| 30d | 2026-11-02 | 0 | 44 | 5 | 8 | 6 | 46 |
+| last60d | 2026-10-03 | 0 | 97 | 9 | 19 | 11 | 108 |
+| 90d | 2026-09-03 | 1 | 134 | 9 | 30 | 11 | 145 |
+| last180d | 2026-06-05 | 2 | 307 | 17 | 89 | 26 | 330 |
+| 360d | 2025-12-07 | 8 | 622 | 17 | 166 | 32 | 648 |
+| last720d | 2024-12-12 | 19 | 1148 | 18 | 310 | 36 | 2108 |
 
 ## Release assets
 
@@ -83,15 +83,6 @@ Lowest-scoring checks:
 | [kubebuilder_linux_ppc64le](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_ppc64le) | 17.2 MiB | `other` |
 | [kubebuilder_linux_s390x](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_s390x) | 18.1 MiB | `other` |
 
-## Distribution status
-
-Reported by **58** distros on [repology.org](https://repology.org/project/kubebuilder). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.16.0` | ✅ latest |
-| Nix unstable | `4.15.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubebuilder` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:54:04Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:50:15Z._
