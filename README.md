@@ -14,12 +14,12 @@ x install kubebuilder
 
 ## Code insight
 
-Total: **156,691** lines of code across **1133** files in the top 5 languages.
+Total: **156,808** lines of code across **1135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 91,179 | 23,302 | 17,433 | 670 |
-| Yaml | 59,674 | 2,210 | 466 | 426 |
+| Go | 91,300 | 23,335 | 17,445 | 672 |
+| Yaml | 59,674 | 2,206 | 466 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
 | Makefile | 1,433 | 440 | 404 | 9 |
 | Sh | 734 | 514 | 228 | 24 |
@@ -31,8 +31,8 @@ Overall score: **7.5 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 17 existing vulnerabilities detected
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Vulnerabilities** (0/10) — 17 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.16.0` (2026-09-10)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 9,387 · **Forks**: 1,722 · **Open issues**: 1,874 · **Contributors**: 889
+- **Stars**: 9,388 · **Forks**: 1,722 · **Open issues**: 1,874 · **Contributors**: 890
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3330 · **Open PRs**: 18 · **Closed issues**: 1835 · **Open issues**: 39 · **Commits**: 6221
+- **Releases**: 88 · **Merged PRs**: 3335 · **Open PRs**: 20 · **Closed issues**: 1835 · **Open issues**: 39 · **Commits**: 6231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 44 | 5 | 8 | 6 | 46 |
-| last60d | 2026-10-03 | 0 | 97 | 9 | 19 | 11 | 108 |
-| 90d | 2026-09-03 | 1 | 134 | 9 | 30 | 11 | 145 |
-| last180d | 2026-06-05 | 2 | 307 | 17 | 89 | 26 | 330 |
-| 360d | 2025-12-07 | 8 | 622 | 17 | 166 | 32 | 648 |
-| last720d | 2024-12-12 | 19 | 1148 | 18 | 310 | 36 | 2108 |
+| 30d | 2026-11-04 | 0 | 47 | 7 | 8 | 6 | 51 |
+| last60d | 2026-10-05 | 0 | 99 | 11 | 19 | 11 | 113 |
+| 90d | 2026-09-05 | 1 | 139 | 11 | 27 | 11 | 150 |
+| last180d | 2026-06-07 | 2 | 312 | 19 | 89 | 26 | 335 |
+| 360d | 2025-12-09 | 8 | 621 | 19 | 166 | 32 | 653 |
+| last720d | 2024-12-14 | 19 | 1151 | 20 | 306 | 36 | 2117 |
 
 ## Release assets
 
@@ -83,6 +83,15 @@ Lowest-scoring checks:
 | [kubebuilder_linux_ppc64le](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_ppc64le) | 17.2 MiB | `other` |
 | [kubebuilder_linux_s390x](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_s390x) | 18.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **59** distros on [repology.org](https://repology.org/project/kubebuilder). **4** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.16.0` | ✅ latest |
+| Nix unstable | `4.15.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubebuilder` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +101,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:50:15Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:18:42Z._
