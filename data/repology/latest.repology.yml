@@ -1,12 +1,3 @@
-- repo: wakemeops
-  subrepo: dev
-  binname: kubebuilder
-  visiblename: kubebuilder
-  version: 4.13.0
-  origversion: 4.13.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: aur
   srcname: kubebuilder
   binname: kubebuilder
@@ -102,15 +93,6 @@
     - nix@cmars.tech
   licenses:
     - Apache-2.0
-- repo: wakemeops
-  subrepo: dev
-  binname: kubebuilder
-  visiblename: kubebuilder
-  version: 4.8.0
-  origversion: 4.8.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: nix_stable_26_05
   srcname: kubebuilder
   visiblename: kubebuilder
@@ -120,6 +102,19 @@
   summary: SDK for building Kubernetes APIs using CRDs
   maintainers:
     - nix@cmars.tech
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubebuilder
+  visiblename: kubebuilder
+  version: 4.15.0
+  origversion: null
+  status: outdated
+  summary: SDK for building Kubernetes APIs using CRDs
+  maintainers:
+    - hythera@github
+    - hello@anthonyrabbito.com
+    - dymkod@gmail.com
   licenses:
     - Apache-2.0
 - repo: nix_unstable
@@ -175,6 +170,15 @@
   subrepo: dev
   binname: kubebuilder
   visiblename: kubebuilder
+  version: 4.13.0
+  origversion: 4.13.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: kubebuilder
+  visiblename: kubebuilder
   version: 4.12.0
   origversion: 4.12.0-1~ops2deb
   status: legacy
@@ -222,6 +226,15 @@
   visiblename: kubebuilder
   version: 4.9.0
   origversion: 4.9.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: kubebuilder
+  visiblename: kubebuilder
+  version: 4.8.0
+  origversion: 4.8.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
