@@ -31,7 +31,7 @@ x install kubebuilder
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 17 existing vulnerabilities detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
@@ -43,27 +43,27 @@ x install kubebuilder
 ## 发布
 
 - **最新版本**: `v4.16.0` (2026-09-10)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 9,389 · **Fork**: 1,722 · **开放 issue**: 1,879 · **贡献者**: 891
+- **Star**: 9,390 · **Fork**: 1,722 · **开放 issue**: 1,879 · **贡献者**: 891
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 3349 · **开放 PR**: 18 · **已关闭 issue**: 1841 · **开放 issue**: 38 · **提交数**: 6260
+- **发布数**: 88 · **已合并 PR**: 3350 · **开放 PR**: 20 · **已关闭 issue**: 1841 · **开放 issue**: 38 · **提交数**: 6262
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 46 | 5 | 12 | 7 | 0 |
-| last60d | 2026-10-10 | 0 | 109 | 8 | 22 | 8 | 0 |
-| 90d | 2026-09-10 | 1 | 141 | 9 | 32 | 10 | 0 |
-| last180d | 2026-06-12 | 2 | 310 | 16 | 85 | 22 | 0 |
-| 360d | 2025-12-14 | 8 | 628 | 17 | 171 | 31 | 0 |
-| last720d | 2024-12-19 | 19 | 1162 | 18 | 310 | 35 | 2138 |
+| 30d | 2026-11-10 | 0 | 47 | 7 | 12 | 7 | 59 |
+| last60d | 2026-10-11 | 0 | 110 | 10 | 22 | 8 | 126 |
+| 90d | 2026-09-11 | 0 | 141 | 11 | 32 | 10 | 157 |
+| last180d | 2026-06-13 | 2 | 310 | 18 | 85 | 22 | 333 |
+| 360d | 2025-12-15 | 8 | 629 | 19 | 171 | 31 | 665 |
+| last720d | 2024-12-20 | 19 | 1162 | 20 | 310 | 35 | 2140 |
 
 ## Release 资产
 
@@ -92,4 +92,4 @@ kubebuilder 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:11:57Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T15:43:45Z._
