@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,390 · **Forks**: 1,722 · **Open issues**: 1,879 · **Contributors**: 893
+- **Stars**: 9,391 · **Forks**: 1,722 · **Open issues**: 1,880 · **Contributors**: 893
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3353 · **Open PRs**: 19 · **Closed issues**: 1841 · **Open issues**: 38 · **Commits**: 6267
+- **Releases**: 88 · **Merged PRs**: 3353 · **Open PRs**: 25 · **Closed issues**: 1841 · **Open issues**: 39 · **Commits**: 6267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 48 | 7 | 11 | 7 | 62 |
-| last60d | 2026-10-12 | 0 | 111 | 10 | 22 | 8 | 129 |
-| 90d | 2026-09-12 | 0 | 142 | 11 | 32 | 10 | 160 |
-| last180d | 2026-06-14 | 2 | 311 | 17 | 85 | 22 | 336 |
-| 360d | 2025-12-16 | 8 | 630 | 18 | 171 | 31 | 668 |
-| last720d | 2024-12-21 | 19 | 1165 | 19 | 310 | 35 | 2144 |
+| 30d | 2026-11-12 | 0 | 45 | 13 | 11 | 8 | 62 |
+| last60d | 2026-10-13 | 0 | 111 | 16 | 20 | 9 | 129 |
+| 90d | 2026-09-13 | 0 | 142 | 17 | 32 | 11 | 160 |
+| last180d | 2026-06-15 | 2 | 305 | 23 | 85 | 23 | 336 |
+| 360d | 2025-12-17 | 8 | 630 | 24 | 171 | 32 | 668 |
+| last720d | 2024-12-22 | 19 | 1165 | 25 | 310 | 36 | 2144 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:41:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:15:44Z._
