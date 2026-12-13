@@ -14,11 +14,11 @@ x install kubebuilder
 
 ## Code insight
 
-Total: **164,140** lines of code across **1157** files in the top 5 languages.
+Total: **164,892** lines of code across **1157** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 98,514 | 24,318 | 18,126 | 694 |
+| Go | 99,266 | 24,422 | 18,193 | 694 |
 | Yaml | 59,427 | 2,214 | 466 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
 | Makefile | 1,442 | 442 | 407 | 9 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Vulnerabilities** (0/10) — 19 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.16.0` (2026-09-10)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 9,391 · **Forks**: 1,722 · **Open issues**: 1,880 · **Contributors**: 893
+- **Stars**: 9,391 · **Forks**: 1,722 · **Open issues**: 1,880 · **Contributors**: 896
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3353 · **Open PRs**: 25 · **Closed issues**: 1841 · **Open issues**: 39 · **Commits**: 6267
+- **Releases**: 88 · **Merged PRs**: 3362 · **Open PRs**: 20 · **Closed issues**: 1844 · **Open issues**: 36 · **Commits**: 6285
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 45 | 13 | 11 | 8 | 62 |
-| last60d | 2026-10-13 | 0 | 111 | 16 | 20 | 9 | 129 |
-| 90d | 2026-09-13 | 0 | 142 | 17 | 32 | 11 | 160 |
-| last180d | 2026-06-15 | 2 | 305 | 23 | 85 | 23 | 336 |
-| 360d | 2025-12-17 | 8 | 630 | 24 | 171 | 32 | 668 |
-| last720d | 2024-12-22 | 19 | 1165 | 25 | 310 | 36 | 2144 |
+| 30d | 2026-11-13 | 0 | 52 | 8 | 14 | 5 | 53 |
+| last60d | 2026-10-14 | 0 | 110 | 11 | 22 | 6 | 111 |
+| 90d | 2026-09-14 | 0 | 148 | 12 | 34 | 8 | 166 |
+| last180d | 2026-06-16 | 1 | 313 | 18 | 87 | 20 | 330 |
+| 360d | 2025-12-18 | 8 | 634 | 19 | 173 | 29 | 670 |
+| last720d | 2024-12-23 | 19 | 1174 | 20 | 313 | 33 | 2162 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:15:44Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:06:13Z._
