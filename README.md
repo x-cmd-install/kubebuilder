@@ -14,11 +14,11 @@ x install kubebuilder
 
 ## Code insight
 
-Total: **164,892** lines of code across **1157** files in the top 5 languages.
+Total: **165,332** lines of code across **1157** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 99,266 | 24,422 | 18,193 | 694 |
+| Go | 99,706 | 24,510 | 18,241 | 694 |
 | Yaml | 59,427 | 2,214 | 466 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
 | Makefile | 1,442 | 442 | 407 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.16.0` (2026-09-10)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 9,391 · **Forks**: 1,722 · **Open issues**: 1,880 · **Contributors**: 896
+- **Stars**: 9,391 · **Forks**: 1,721 · **Open issues**: 1,880 · **Contributors**: 896
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3362 · **Open PRs**: 20 · **Closed issues**: 1844 · **Open issues**: 36 · **Commits**: 6285
+- **Releases**: 88 · **Merged PRs**: 3366 · **Open PRs**: 18 · **Closed issues**: 1844 · **Open issues**: 36 · **Commits**: 6293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 52 | 8 | 14 | 5 | 53 |
-| last60d | 2026-10-14 | 0 | 110 | 11 | 22 | 6 | 111 |
-| 90d | 2026-09-14 | 0 | 148 | 12 | 34 | 8 | 166 |
-| last180d | 2026-06-16 | 1 | 313 | 18 | 87 | 20 | 330 |
-| 360d | 2025-12-18 | 8 | 634 | 19 | 173 | 29 | 670 |
-| last720d | 2024-12-23 | 19 | 1174 | 20 | 313 | 33 | 2162 |
+| 30d | 2026-11-14 | 0 | 55 | 7 | 14 | 5 | 57 |
+| last60d | 2026-10-15 | 0 | 111 | 10 | 22 | 6 | 115 |
+| 90d | 2026-09-15 | 0 | 152 | 11 | 33 | 8 | 170 |
+| last180d | 2026-06-17 | 1 | 316 | 16 | 87 | 20 | 334 |
+| 360d | 2025-12-19 | 8 | 638 | 17 | 173 | 29 | 674 |
+| last720d | 2024-12-24 | 19 | 1176 | 18 | 312 | 33 | 2167 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:06:13Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:41:45Z._
