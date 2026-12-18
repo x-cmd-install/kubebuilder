@@ -14,11 +14,11 @@ x install kubebuilder
 
 ## 代码洞察
 
-合计: **165,892** 行代码（覆盖前 5 种语言、共 **1158** 个文件）。
+合计: **165,893** 行代码（覆盖前 5 种语言、共 **1158** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 100,267 | 24,555 | 18,301 | 695 |
+| Go | 100,268 | 24,556 | 18,301 | 695 |
 | Yaml | 59,437 | 2,214 | 466 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
 | Makefile | 1,431 | 450 | 407 | 9 |
@@ -43,27 +43,27 @@ x install kubebuilder
 ## 发布
 
 - **最新版本**: `v4.16.0` (2026-09-10)
-- **最近提交**: 2026-12-16
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 9,390 · **Fork**: 1,722 · **开放 issue**: 1,880 · **贡献者**: 897
+- **Star**: 9,392 · **Fork**: 1,724 · **开放 issue**: 1,880 · **贡献者**: 897
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 3386 · **开放 PR**: 16 · **已关闭 issue**: 1845 · **开放 issue**: 35 · **提交数**: 6331
+- **发布数**: 88 · **已合并 PR**: 3387 · **开放 PR**: 19 · **已关闭 issue**: 1845 · **开放 issue**: 35 · **提交数**: 6332
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 73 | 5 | 13 | 2 | 80 |
-| last60d | 2026-10-18 | 0 | 129 | 8 | 20 | 5 | 139 |
-| 90d | 2026-09-18 | 0 | 171 | 10 | 34 | 7 | 194 |
-| last180d | 2026-06-20 | 1 | 333 | 14 | 87 | 18 | 358 |
-| 360d | 2025-12-22 | 8 | 656 | 15 | 174 | 28 | 698 |
-| last720d | 2024-12-27 | 19 | 1189 | 16 | 311 | 32 | 2200 |
+| 30d | 2026-11-18 | 0 | 71 | 8 | 10 | 1 | 81 |
+| last60d | 2026-10-19 | 0 | 125 | 11 | 20 | 5 | 140 |
+| 90d | 2026-09-19 | 0 | 172 | 13 | 34 | 7 | 195 |
+| last180d | 2026-06-21 | 1 | 332 | 17 | 87 | 18 | 359 |
+| 360d | 2025-12-23 | 8 | 657 | 18 | 174 | 28 | 699 |
+| last720d | 2024-12-28 | 19 | 1190 | 19 | 311 | 32 | 2193 |
 
 ## Release 资产
 
@@ -83,6 +83,15 @@ x install kubebuilder
 | [kubebuilder_linux_ppc64le](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_ppc64le) | 17.2 MiB | `other` |
 | [kubebuilder_linux_s390x](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_s390x) | 18.1 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kubebuilder) 上共有 **59** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `4.16.0` | ✅ latest |
+| Nix unstable | `4.15.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 kubebuilder 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubebuilder` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +101,4 @@ kubebuilder 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:43:05Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:40:53Z._
