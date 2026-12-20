@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,392 · **Forks**: 1,724 · **Open issues**: 1,881 · **Contributors**: 897
+- **Stars**: 9,394 · **Forks**: 1,723 · **Open issues**: 1,881 · **Contributors**: 897
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 69 | 13 | 10 | 2 | 81 |
-| last60d | 2026-10-20 | 0 | 124 | 16 | 20 | 6 | 140 |
-| 90d | 2026-09-20 | 0 | 172 | 18 | 34 | 8 | 195 |
-| last180d | 2026-06-22 | 1 | 327 | 22 | 86 | 19 | 359 |
-| 360d | 2025-12-24 | 8 | 657 | 23 | 174 | 29 | 699 |
-| last720d | 2024-12-29 | 19 | 1190 | 24 | 310 | 33 | 2193 |
+| 30d | 2026-11-20 | 0 | 67 | 13 | 10 | 2 | 81 |
+| last60d | 2026-10-21 | 0 | 124 | 16 | 20 | 6 | 140 |
+| 90d | 2026-09-21 | 0 | 165 | 18 | 34 | 8 | 195 |
+| last180d | 2026-06-23 | 1 | 325 | 22 | 86 | 19 | 359 |
+| 360d | 2025-12-25 | 8 | 657 | 23 | 174 | 29 | 699 |
+| last720d | 2024-12-30 | 19 | 1186 | 24 | 309 | 33 | 2193 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:21:18Z._
