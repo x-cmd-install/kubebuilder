@@ -1,3 +1,12 @@
+- repo: wakemeops
+  subrepo: dev
+  binname: kubebuilder
+  visiblename: kubebuilder
+  version: 4.16.0
+  origversion: 4.16.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
 - repo: aur
   srcname: kubebuilder
   binname: kubebuilder
@@ -117,6 +126,15 @@
     - dymkod@gmail.com
   licenses:
     - Apache-2.0
+- repo: wakemeops
+  subrepo: dev
+  binname: kubebuilder
+  visiblename: kubebuilder
+  version: 4.9.0
+  origversion: 4.9.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: nix_unstable
   srcname: kubebuilder
   visiblename: kubebuilder
@@ -130,15 +148,43 @@
     - dymkod@gmail.com
   licenses:
     - Apache-2.0
-- repo: wakemeops
-  subrepo: dev
+- repo: vaur
+  srcname: kubebuilder
   binname: kubebuilder
   visiblename: kubebuilder
   version: 4.16.0
-  origversion: 4.16.0-1~ops2deb
+  origversion: 4.16.0-1
   status: newest
+  summary: SDK for building Kubernetes APIs
   maintainers:
-    - ops2deb@upciti.com
+    - vianney@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: kubebuilder-bin
+  binname: kubebuilder-bin
+  visiblename: kubebuilder-bin
+  version: 4.16.0
+  origversion: 4.16.0-1
+  status: newest
+  summary: SDK for building Kubernetes APIs
+  maintainers:
+    - vianney@aur
+    - voltbit@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: kubebuilder-git
+  binname: kubebuilder-git
+  visiblename: kubebuilder-git
+  version: 4.10.1.r99.g013481333
+  origversion: 4.10.1.r99.g013481333-1
+  status: rolling
+  summary: SDK for building Kubernetes APIs
+  maintainers:
+    - vianney@aur
+  licenses:
+    - Apache
 - repo: wakemeops
   subrepo: dev
   binname: kubebuilder
@@ -217,15 +263,6 @@
   visiblename: kubebuilder
   version: 4.10.0
   origversion: 4.10.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: kubebuilder
-  visiblename: kubebuilder
-  version: 4.9.0
-  origversion: 4.9.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
