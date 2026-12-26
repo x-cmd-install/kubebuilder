@@ -14,15 +14,15 @@ x install kubebuilder
 
 ## Code insight
 
-Total: **169,837** lines of code across **1158** files in the top 5 languages.
+Total: **171,422** lines of code across **1153** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 104,208 | 25,223 | 18,832 | 695 |
-| Yaml | 59,439 | 2,214 | 466 | 426 |
+| Go | 105,623 | 25,374 | 18,941 | 702 |
+| Yaml | 59,241 | 2,239 | 468 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
 | Makefile | 1,431 | 450 | 407 | 9 |
-| Sh | 736 | 515 | 228 | 24 |
+| Pan | 956 | 0 | 40 | 12 |
 
 ## OpenSSF Scorecard
 
@@ -31,8 +31,8 @@ Overall score: **7.5 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 19 existing vulnerabilities detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.16.0` (2026-09-10)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-26
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 9,399 · **Forks**: 1,727 · **Open issues**: 1,883 · **Contributors**: 899
+- **Stars**: 9,399 · **Forks**: 1,729 · **Open issues**: 1,884 · **Contributors**: 900
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3405 · **Open PRs**: 25 · **Closed issues**: 1847 · **Open issues**: 36 · **Commits**: 6370
+- **Releases**: 88 · **Merged PRs**: 3427 · **Open PRs**: 19 · **Closed issues**: 1851 · **Open issues**: 33 · **Commits**: 6407
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 80 | 14 | 10 | 3 | 89 |
-| last60d | 2026-10-25 | 0 | 140 | 17 | 21 | 7 | 148 |
-| 90d | 2026-09-25 | 0 | 183 | 19 | 35 | 9 | 207 |
-| last180d | 2026-06-27 | 1 | 339 | 23 | 87 | 20 | 369 |
-| 360d | 2025-12-29 | 8 | 663 | 24 | 171 | 29 | 694 |
-| last720d | 2025-01-03 | 19 | 1194 | 25 | 310 | 33 | 2217 |
+| 30d | 2026-11-26 | 0 | 97 | 11 | 10 | 2 | 111 |
+| last60d | 2026-10-27 | 0 | 154 | 13 | 22 | 6 | 170 |
+| 90d | 2026-09-27 | 0 | 205 | 15 | 33 | 8 | 229 |
+| last180d | 2026-06-29 | 1 | 357 | 16 | 91 | 17 | 391 |
+| 360d | 2025-12-31 | 8 | 674 | 18 | 172 | 26 | 716 |
+| last720d | 2025-01-05 | 19 | 1216 | 19 | 314 | 30 | 2254 |
 
 ## Release assets
 
@@ -83,15 +83,6 @@ Lowest-scoring checks:
 | [kubebuilder_linux_ppc64le](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_ppc64le) | 17.2 MiB | `other` |
 | [kubebuilder_linux_s390x](https://github.com/kubernetes-sigs/kubebuilder/releases/download/v4.16.0/kubebuilder_linux_s390x) | 18.1 MiB | `other` |
 
-## Distribution status
-
-Reported by **62** distros on [repology.org](https://repology.org/project/kubebuilder). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.16.0` | ✅ latest |
-| Nix unstable | `4.15.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubebuilder` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:28:21Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:17:50Z._
