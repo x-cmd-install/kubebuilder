@@ -31,8 +31,8 @@ Overall score: **7.5 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.16.0` (2026-09-10)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 13
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 3448 · **Open PRs**: 24 · **Closed issues**: 1854 · **Open issues**: 33 · **Commits**: 6454
+- **Releases**: 88 · **Merged PRs**: 3451 · **Open PRs**: 20 · **Closed issues**: 1854 · **Open issues**: 33 · **Commits**: 6460
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 111 | 17 | 10 | 3 | 121 |
-| last60d | 2026-11-01 | 0 | 161 | 19 | 21 | 7 | 186 |
-| 90d | 2026-10-02 | 0 | 213 | 20 | 35 | 8 | 247 |
-| last180d | 2026-07-04 | 1 | 368 | 21 | 81 | 15 | 400 |
-| 360d | 2026-01-05 | 8 | 675 | 23 | 169 | 25 | 722 |
-| last720d | 2025-01-10 | 19 | 1229 | 24 | 315 | 30 | 2296 |
+| 30d | 2026-12-02 | 0 | 114 | 13 | 10 | 3 | 124 |
+| last60d | 2026-11-02 | 0 | 161 | 14 | 21 | 6 | 189 |
+| 90d | 2026-10-03 | 0 | 216 | 16 | 35 | 8 | 250 |
+| last180d | 2026-07-05 | 1 | 366 | 17 | 79 | 15 | 403 |
+| 360d | 2026-01-06 | 8 | 674 | 19 | 167 | 25 | 725 |
+| last720d | 2025-01-11 | 19 | 1232 | 20 | 315 | 30 | 2301 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for kubebuilder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:55:41Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:18:44Z._

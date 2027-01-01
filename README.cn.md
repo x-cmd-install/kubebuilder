@@ -31,8 +31,8 @@ x install kubebuilder
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,7 +43,7 @@ x install kubebuilder
 ## 发布
 
 - **最新版本**: `v4.16.0` (2026-09-10)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 13 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install kubebuilder
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 3448 · **开放 PR**: 24 · **已关闭 issue**: 1854 · **开放 issue**: 33 · **提交数**: 6454
+- **发布数**: 88 · **已合并 PR**: 3451 · **开放 PR**: 20 · **已关闭 issue**: 1854 · **开放 issue**: 33 · **提交数**: 6460
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 111 | 17 | 10 | 3 | 121 |
-| last60d | 2026-11-01 | 0 | 161 | 19 | 21 | 7 | 186 |
-| 90d | 2026-10-02 | 0 | 213 | 20 | 35 | 8 | 247 |
-| last180d | 2026-07-04 | 1 | 368 | 21 | 81 | 15 | 400 |
-| 360d | 2026-01-05 | 8 | 675 | 23 | 169 | 25 | 722 |
-| last720d | 2025-01-10 | 19 | 1229 | 24 | 315 | 30 | 2296 |
+| 30d | 2026-12-02 | 0 | 114 | 13 | 10 | 3 | 124 |
+| last60d | 2026-11-02 | 0 | 161 | 14 | 21 | 6 | 189 |
+| 90d | 2026-10-03 | 0 | 216 | 16 | 35 | 8 | 250 |
+| last180d | 2026-07-05 | 1 | 366 | 17 | 79 | 15 | 403 |
+| 360d | 2026-01-06 | 8 | 674 | 19 | 167 | 25 | 725 |
+| last720d | 2025-01-11 | 19 | 1232 | 20 | 315 | 30 | 2301 |
 
 ## Release 资产
 
@@ -92,4 +92,4 @@ kubebuilder 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:55:43Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:18:45Z._
