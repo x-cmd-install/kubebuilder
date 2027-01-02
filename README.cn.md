@@ -14,14 +14,14 @@ x install kubebuilder
 
 ## 代码洞察
 
-合计: **173,543** 行代码（覆盖前 5 种语言、共 **1159** 个文件）。
+合计: **173,838** 行代码（覆盖前 5 种语言、共 **1161** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 107,631 | 25,507 | 19,151 | 708 |
+| Go | 107,919 | 25,536 | 19,189 | 710 |
 | Yaml | 59,233 | 2,239 | 468 | 426 |
 | Json | 2,408 | 0 | 0 | 4 |
-| Makefile | 1,434 | 446 | 407 | 9 |
+| Makefile | 1,441 | 442 | 409 | 9 |
 | Pan | 1,080 | 0 | 20 | 12 |
 
 ## OpenSSF Scorecard 评分
@@ -32,7 +32,7 @@ x install kubebuilder
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install kubebuilder
 ## 发布
 
 - **最新版本**: `v4.16.0` (2026-09-10)
-- **最近提交**: 2026-12-31
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 9,406 · **Fork**: 1,731 · **开放 issue**: 1,887 · **贡献者**: 901
+- **Star**: 9,406 · **Fork**: 1,732 · **开放 issue**: 1,888 · **贡献者**: 903
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 3451 · **开放 PR**: 20 · **已关闭 issue**: 1854 · **开放 issue**: 33 · **提交数**: 6460
+- **发布数**: 88 · **已合并 PR**: 3458 · **开放 PR**: 23 · **已关闭 issue**: 1854 · **开放 issue**: 34 · **提交数**: 6472
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 114 | 13 | 10 | 3 | 124 |
-| last60d | 2026-11-02 | 0 | 161 | 14 | 21 | 6 | 189 |
-| 90d | 2026-10-03 | 0 | 216 | 16 | 35 | 8 | 250 |
-| last180d | 2026-07-05 | 1 | 366 | 17 | 79 | 15 | 403 |
-| 360d | 2026-01-06 | 8 | 674 | 19 | 167 | 25 | 725 |
-| last720d | 2025-01-11 | 19 | 1232 | 20 | 315 | 30 | 2301 |
+| 30d | 2026-12-03 | 0 | 115 | 16 | 10 | 4 | 131 |
+| last60d | 2026-11-03 | 0 | 167 | 17 | 21 | 7 | 196 |
+| 90d | 2026-10-04 | 0 | 223 | 19 | 35 | 9 | 257 |
+| last180d | 2026-07-06 | 1 | 369 | 20 | 78 | 15 | 410 |
+| 360d | 2026-01-07 | 8 | 680 | 22 | 167 | 26 | 732 |
+| last720d | 2025-01-12 | 19 | 1236 | 23 | 315 | 31 | 2313 |
 
 ## Release 资产
 
@@ -92,4 +92,4 @@ kubebuilder 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:18:45Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:50:18Z._
